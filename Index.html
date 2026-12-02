@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Безопасный интернет — Тренажёр</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛡️ Безопасный интернет</h1>
+            <p class="subtitle">Проверь свои знания о безопасности в сети</p>
+        </header>
+
+        <div id="start-screen" class="screen active">
+            <p>Этот тренажёр поможет вам узнать, насколько вы защищены в интернете.</p>
+            <p>Вам будет задано <strong>5 вопросов</strong>. В конце вы получите результат.</p>
+            <button id="start-btn" class="btn">Начать тест</button>
+        </div>
+
+        <div id="quiz-screen" class="screen">
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+            <p id="question-counter">Вопрос 1 из 5</p>
+            <h2 id="question-text">Текст вопроса</h2>
+            <div id="options-container" class="options"></div>
+            <button id="next-btn" class="btn" disabled>Далее</button>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <h2>Результат</h2>
+            <p id="result-text">Вы ответили правильно на 0 из 5 вопросов.</p>
+            <div id="result-advice" class="advice"></div>
+            <button id="restart-btn" class="btn">Пройти ещё раз</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
